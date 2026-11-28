@@ -29,8 +29,8 @@ weight = 1
 languageName = "English"
 
 [[Languages.en.menu.shortcuts]]
-name = "<i class='fab fa-aws'></i> AWS FCAJ Study Platform"
-identifier = "AWS FCAJ Study Platform"
+name = "<i class='fab fa-aws'></i> FCAJ Study Platform"
+identifier = "FCAJ Study Platform"
 url = "https://cloudjourney.awsfcaj.com/"
 weight = 20
 
@@ -46,8 +46,8 @@ weight = 2
 languageName = "Tiếng Việt"
 
 [[Languages.vi.menu.shortcuts]]
-name = "<i class='fab fa-aws'></i> AWS FCAJ Study Platform"
-identifier = "AWS FCAJ Study Platform"
+name = "<i class='fab fa-aws'></i> Nền tảng học tập FCAJ"
+identifier = "FCAJ Study Platform"
 url = "https://cloudjourney.awsfcaj.com/"
 weight = 20
 
