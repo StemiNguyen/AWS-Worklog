@@ -38,6 +38,6 @@ During my internship, I participated in **three events**, each providing valuabl
 
 &emsp;**Date & Time:** October 2, 2026
 
-&emsp;**Location:** Auditorium, Vietnam
+&emsp;**Location:** AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City
 
 &emsp;**Role:** Participant

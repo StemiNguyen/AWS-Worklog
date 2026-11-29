@@ -20,7 +20,7 @@ The **"Navigating the Future of Cloud & AI in Vietnam"** session featuring **Dr.
 
 * **Date, Location, and Atmosphere:**
   * **Date:** October 2, 2026.
-  * **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.
+  * **Location:** AWS Vietnam Office, 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.
   * The auditorium was packed with students and engineers furiously taking notes. Whenever Dr. Werner Vogels addressed AI and the evolving role of programmers, the entire room grew noticeably quieter.
 
 * **Core Discussion Themes:**

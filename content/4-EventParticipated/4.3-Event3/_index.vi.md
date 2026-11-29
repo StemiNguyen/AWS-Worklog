@@ -20,7 +20,7 @@ Buổi chia sẻ **"Navigating the Future of Cloud & AI in Vietnam"** với di�
 
 * **Thời gian, Địa điểm và Không khí:**
   * **Thời gian:** Ngày 02/10/2026.
-  * **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh.
+  * **Địa điểm:** Văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh.
   * Khán phòng chật kín sinh viên và kỹ sư chăm chú ghi chép. Mỗi khi Dr. Werner Vogels nhắc tới AI và tương lai nghề lập trình, cả hội trường lại trở nên im ắng rõ rệt để lắng nghe từng ý.
 
 * **Các chủ đề trọng tâm:**

@@ -38,6 +38,6 @@ Trong quá trình thực tập, em đã tham gia **3 sự kiện**, mỗi sự k
 
 &emsp;**Thời gian:** Ngày 02/10/2026
 
-&emsp;**Địa điểm:** Hội trường sự kiện tại Việt Nam
+&emsp;**Địa điểm:** Văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự
