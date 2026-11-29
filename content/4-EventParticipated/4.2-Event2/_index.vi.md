@@ -1,74 +1,76 @@
 ---
 title: "Event 2"
-date: 2026-10-02
+date: 2026-09-29
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
 
-# TỔNG KẾT SỰ KIỆN: NAVIGATING THE FUTURE OF CLOUD & AI IN VIETNAM
+# TỔNG KẾT SỰ KIỆN: AWS CLOUD AND AI DAY HANOI 2026 (HCMC WATCH PARTY)
 
 ### Mục Đích Của Sự Kiện
 
-Buổi chia sẻ **"Navigating the Future of Cloud & AI in Vietnam"** với diễn giả **Dr. Werner Vogels** (Giám đốc Công nghệ – CTO của Amazon) được tổ chức nhằm:
-* **Giải đáp tương lai nghề kỹ sư phần mềm trong kỷ nguyên AI:** Trả lời thẳng thắn câu hỏi mà sinh viên và lập trình viên đều trăn trở — *"Liệu AI có thay thế lập trình viên?"* — bằng góc nhìn thực tế thay vì những lời trấn an sáo rỗng.
-* **Chia sẻ bài học thực tế về kiến trúc Cloud và vận hành:** Rút ra từ chính lịch sử mở rộng hệ thống, thiết kế cơ sở dữ liệu và kỷ luật vận hành của Amazon để cho thấy tải trọng thực tế (workload) quyết định việc chọn công nghệ như thế nào.
-* **Định hình chân dung "Renaissance Developer":** Chỉ ra những phẩm chất cốt lõi, tư duy hệ thống và tinh thần chịu trách nhiệm giúp kỹ sư phần mềm giữ vững giá trị khi làm việc cùng công cụ AI.
+Khi sự kiện **AWS Cloud and AI Day Hanoi 2026** diễn ra tại Hà Nội, tôi không thể bay ra tham dự trực tiếp nên đã đăng ký tham gia buổi **Watch Party tại TP. Hồ Chí Minh** ở văn phòng AWS (tầng 26/36, tòa nhà Bitexco Financial Tower) do cộng đồng **AWS Study Group** tổ chức, với mục tiêu:
+* **Cập nhật trực tiếp bước tiến công nghệ:** Theo dõi các giải pháp hạ tầng đám mây mới nhất cùng những đột phá về Generative AI và Agentic AI trên nền tảng AWS cùng cộng đồng builder tại TP.HCM.
+* **Nắm bắt lộ trình chuyển dịch từ PoC sang Production:** Học hỏi kinh nghiệm thực tiễn về triển khai AI vào vận hành thực tế, tối ưu chi phí và bài toán hiệu quả đầu tư (ROI).
+* **Giao lưu và thảo luận tại chỗ:** Biến việc xem livestream thành các cuộc trao đổi trực tiếp, cởi mở với các Solutions Architect và đồng nghiệp cùng tham dự tại văn phòng AWS.
 
 ## Tổng quan về sự kiện
 
-* **Thời gian, Địa điểm và Không khí:**
-  * **Thời gian:** Ngày 02/10/2026.
-  * **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh.
-  * Khán phòng chật kín sinh viên và kỹ sư chăm chú ghi chép. Mỗi khi Dr. Werner Vogels nhắc tới AI và tương lai nghề lập trình, cả hội trường lại trở nên im ắng rõ rệt để lắng nghe từng ý.
+* **Địa điểm, Quy mô và Không khí:**
+  * **Địa điểm:** Văn phòng AWS, tầng 26/36, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh.
+  * Căn phòng chật kín **hơn 300 builders** sẵn sàng gác lại công việc thường ngày để tham dự trọn vẹn cả ngày.
+  * Không khí diễn ra ấm cúng nhưng rất sôi nổi: hễ màn hình livestream chuyển sang giờ giải lao là mọi người xung quanh lập tức quay sang thảo luận về những nội dung vừa nghe. Ban đầu tôi chỉ định đến xem livestream và cảm nhận không khí, nhưng hóa ra giá trị lớn nhất lại đến từ chính những cuộc trò chuyện bên lề đó.
 
-* **Các chủ đề trọng tâm:**
-  * **Sự cố ngày mua sắm cao điểm & Thiết kế theo Workload:** Bài học quá tải cơ sở dữ liệu quan hệ thời kỳ đầu của Amazon và cách họ thiết kế lại dựa trên hành vi truy vấn thực tế.
-  * **Kỷ luật vận hành và Khả năng phục hồi (Resilience):** Lý do không nên tin vào số liệu trung bình và cách Amazon chủ động diễn tập sự cố.
-  * **Hình mẫu "Renaissance Developer" & AI như trình biên dịch ngôn ngữ tự nhiên:** 5 phẩm chất giúp kỹ sư luôn giữ vai trò trung tâm.
-  * **Cảnh giác trước lối mòn tư duy:** Lời nhắc của Grace Hopper về câu nói nguy hiểm *"we've always done it this way"*.
+* **Cấu trúc chương trình (Livestream từ Hà Nội & Thảo luận tại Watch Party TP.HCM):**
+  * **Phiên toàn thể (Keynote) buổi sáng:**
+    * Đại diện AWS Việt Nam (ông Eric Yeo) và các chuyên gia quốc tế điểm lại bức tranh chuyển đổi số và công bố khảo sát mới nhất về mức độ sẵn sàng ứng dụng AI tại Việt Nam.
+    * Các câu chuyện thực tế (Case Studies) tiêu biểu từ **Techcombank** (chiến lược AI-First) và startup **Diaflow** (điều phối AI Agent trên AWS).
+  * **Các phân ban chuyên đề (Breakout Tracks) & Thảo luận bàn tròn (Roundtable):**
+    * *Track 1 – AI & Data Innovation:* Đi sâu vào Amazon Bedrock, Vector Databases, quy trình RAG nâng cao và Agentic AI.
+    * *Track 2 – Cloud Architecture & Modern Infrastructure:* Tối ưu hạ tầng, FinOps, Platform Engineering và Serverless.
+    * *Track 3 – Security & Governance:* Kiểm soát rủi ro, phân quyền IAM cho Agentic AI và bảo vệ dữ liệu doanh nghiệp.
+    * *Phiên thảo luận bàn tròn tại Watch Party:* Các Solutions Architect và lập trình viên chia sẻ rất thẳng thắn về thực tế đưa AI Agent từ bản thử nghiệm (PoC) lên vận hành thật (production) cùng những cách tối ưu chi phí cloud thực tế.
 
 ## Những điều tôi học được từ sự kiện
 
-### Sự cố ngày mua sắm cao điểm & Kiến trúc bám sát Workload
-* Dr. Werner Vogels kể lại một sự cố thời kỳ đầu của Amazon vào mùa mua sắm cao điểm khi cơ sở dữ liệu quan hệ bị quá tải, gây gián đoạn suốt cả ngày và thiệt hại lớn.
-* Khi nhà cung cấp phần mềm chỉ ra rằng Amazon đã đẩy sản phẩm vượt quá giới hạn thiết kế, Vogels thẳng thắn thừa nhận họ đúng.
-* Thay vì vá lỗi tạm thời, đội ngũ kỹ sư Amazon đã lùi lại một bước để đo lường cách hệ thống thực sự được sử dụng. Khi nhận ra phần lớn truy vấn chỉ là tra cứu key-value đơn giản chứ không cần cơ sở dữ liệu quan hệ nặng nề, họ đã tạo ra **Dynamo** và sau đó là **Amazon DynamoDB**.
+### Sự trỗi dậy của Agentic AI
+* Không còn dừng lại ở việc dùng LLM để sinh văn bản hay chatbot hỏi-đáp thông thường, trọng tâm năm nay là **Agentic AI** — các AI agent có khả năng tự phân tích mục tiêu, gọi API, truy vấn cơ sở dữ liệu nội bộ và phối hợp đa tác vụ (multi-agent orchestration) để xử lý các quy trình phức tạp.
+* Bài toán phân quyền (IAM) cho các tác nhân AI trở thành ưu tiên sống còn nhằm ngăn chặn hành động ngoài ý muốn và lộ lọt dữ liệu nhạy cảm.
 
-### Kỷ luật vận hành (Operational Discipline)
-* Theo Vogels, dựa vào giá trị trung bình rất dễ khiến kỹ sư tự đánh lừa bản thân, vì con số trung bình che giấu trải nghiệm tồi tệ của người dùng ở phần đuôi (extreme ends).
-* Kỹ sư cần giữ tư duy **"mọi thứ đều có thể hỏng bất cứ lúc nào" (everything fails all the time)**. Amazon rèn luyện điều này bằng các buổi diễn tập chủ động: cố tình ngắt một phần hạ tầng đang chạy thật để kiểm tra khả năng chịu lỗi của hệ thống.
+### Chuyển dịch từ PoC sang Production (Operational Maturity)
+* Nhiều doanh nghiệp bị mắc kẹt ở giai đoạn PoC do thiếu chiến lược vận hành lâu dài (Day-2 Operations).
+* Để đưa AI vào production an toàn, cần thiết lập đồng bộ:
+  * **FinOps cho AI:** Theo dõi và dự báo chi phí token cũng như tài nguyên GPU.
+  * **Observability:** Giám sát độ trễ, hiện tượng suy giảm độ chính xác (drift) và ảo giác (hallucination) theo thời gian thực.
+  * **AI Guardrails:** Bộ lọc an toàn cho dữ liệu đầu vào và đầu ra.
 
-### Hình mẫu "Renaissance Developer"
-* Lập trình viên sẽ không trở nên lỗi thời nếu phát triển dựa trên 5 phẩm chất:
-  * **Sự tò mò (Curiosity)** để luôn tìm hiểu bản chất hoạt động bên dưới.
-  * **Tư duy hệ thống (Systems thinking)** để nhìn thấy bức tranh tổng thể thay vì chỉ các tính năng rời rạc.
-  * **Tinh thần làm chủ (Ownership)** đối với độ tin cậy, bảo mật và chất lượng sản phẩm mình làm ra.
-  * **Kiến thức rộng kết hợp chuyên môn sâu** trên toàn bộ vòng đời phát triển phần mềm.
-  * **Kỹ năng giao tiếp (Communication skills)** để làm rõ bài toán đằng sau các yêu cầu mơ hồ và giải thích các đánh đổi kỹ thuật.
-* Ông ví AI như một **"trình biên dịch ngôn ngữ tự nhiên" (natural-language compiler)** — cực kỳ nhanh nhưng vẫn dễ sinh ra sai sót, nên kết quả đầu ra luôn cần con người kiểm chứng.
+### Dữ liệu là bệ phóng quyết định (Data Foundation)
+* Mô hình AI chỉ thông minh khi được nuôi dưỡng bởi nguồn dữ liệu chất lượng. Một nền tảng dữ liệu hiện đại (Data Lakehouse, kết nối dữ liệu phân tán, tích hợp Vector Search) là điều kiện tiên quyết trước khi muốn mở rộng năng lực AI.
 
-### Cảnh giác với câu nói "We've Always Done It This Way"
-* Khép lại bài nói chuyện, Dr. Werner Vogels trích lại lời cảnh báo nổi tiếng của Grace Hopper về cụm từ nguy hiểm nhất trong ngành phần mềm — nhắc nhở mỗi kỹ sư phải định kỳ rà soát và làm mới cách học, cách thiết kế cũng như cách viết code của chính mình.
+### Vai trò của Platform Engineering
+* Nhóm hạ tầng đang dịch chuyển sang xây dựng Internal Developer Platforms (IDP), giúp đội ngũ sản phẩm tự phục vụ (self-service) tài nguyên cloud và môi trường AI mà vẫn tuân thủ các tiêu chuẩn kỹ thuật và bảo mật chung.
 
-## Bài học áp dụng vào công việc
+### Bức tranh thực tế tại Việt Nam
+* Tỷ lệ doanh nghiệp Việt ứng dụng AI đạt khoảng 26% (ngành ngân hàng dẫn đầu với hơn 40%). Dù đa số doanh nghiệp tiên phong ghi nhận tín hiệu tích cực về doanh thu và hiệu suất, rào cản lớn nhất vẫn là **thiếu khung đo lường ROI chuẩn xác** và **thiếu hụt nhân sự chuyên sâu về Data/AI**.
 
-Sau buổi chia sẻ, tôi đặt ra 5 nguyên tắc hành động cụ thể cho quá trình học và làm dự án:
-1. **AI viết code, nhưng tôi là người chịu trách nhiệm:** Không bao giờ commit một dòng code do AI tạo ra mà bản thân không giải thích được. Trước khi chấp nhận code, phải tự kiểm tra các edge case, lỗ hổng bảo mật và điểm nghẽn hiệu năng.
-2. **Nhìn toàn bộ hệ thống thay vì các tính năng đơn lẻ:** Tự vẽ lại toàn bộ luồng dữ liệu của dự án cá nhân từ giao diện (UI) xuống cơ sở dữ liệu và tự đặt câu hỏi: *điều gì sẽ xảy ra nếu thành phần này bị sập?* Phần lớn sự cố nghiêm trọng đều bắt nguồn từ những giả định không được kiểm chứng.
-3. **Hiểu rõ Workload thực tế trước khi chọn Tech Stack:** Không chọn công cụ hay framework chỉ vì xu hướng. Trước khi quyết định, phải liệt kê rõ các loại truy vấn và nhu cầu xử lý dữ liệu thực sự của ứng dụng.
-4. **Coi trọng kỹ năng giao tiếp:** Xem giao tiếp là năng lực cốt lõi để nắm bắt đúng vấn đề, giải thích các đánh đổi kỹ thuật cho người không chuyên, luyện viết tài liệu súc tích và chủ động thuyết trình nhiều hơn trong các dự án nhóm.
-5. **Định kỳ rà soát lại kiến trúc và mã nguồn AI hỗ trợ:** Tránh đi theo lối mòn cũ bằng cách chủ động vẽ lại sơ đồ kiến trúc và kiểm tra lại toàn bộ đoạn code từng nhờ AI viết.
+## 4 bài học áp dụng ngay vào công việc
+
+Nghe các kỹ sư đi trước phân tích thẳng các vướng mắc thực tế tại bàn tròn mang lại tác động mạnh hơn nhiều so với việc chỉ đọc slide. Tôi rút ra 4 thay đổi cụ thể cho dự án của mình:
+1. **Bản demo chạy được mới chỉ là vạch xuất phát:** Khoảng cách từ một AI Agent chạy mượt trên máy cá nhân đến khi vận hành ổn định trên production là rất lớn. Với dự án cá nhân của mình, tôi sẽ bổ sung những phần trước đây hay bỏ qua: ghi log truy vết mọi hành động của agent, siết quyền truy cập theo nguyên tắc tối thiểu (least privilege) và thiết lập giám sát để phát hiện khi agent xử lý sai.
+2. **Dữ liệu quyết định trần năng lực của AI:** Bài học về nền tảng dữ liệu khiến tôi nhìn thẳng vào dự án hiện tại — dữ liệu còn phân tán và quy ước đặt tên thiếu đồng nhất. Ngay trong tuần này, tôi sẽ gom gọn và chuẩn hóa lại bộ dữ liệu trước khi nghĩ đến việc nâng cấp mô hình hay làm agent "thông minh hơn".
+3. **Chi phí là bài toán kiến trúc, không phải việc tính sau:** Trước đây tôi chỉ quan tâm làm sao cho hệ thống chạy được. Các buổi thảo luận nhắc tôi rằng kỹ sư chuyên nghiệp phải đưa bài toán chi phí vào ngay lúc vẽ sơ đồ kiến trúc thay vì đợi cuối tháng mới giật mình với hóa đơn. Tôi sẽ tập thói quen ước tính chi phí cho mọi dự án — kể cả dự án học tập — và đối chiếu với mức sử dụng thực tế sau 30 ngày.
+4. **Đừng ngại bắt chuyện tại sự kiện:** Bản thân tôi vốn khá ngại bắt chuyện với người lạ, nhưng lần này tôi chủ động hỏi thăm công việc của vài người ngồi cạnh. Những cuộc trò chuyện ngắn đó mang lại góc nhìn thực tế hơn rất nhiều so với việc tự cày tài liệu ở nhà. Mục tiêu của tôi ở các sự kiện tới là làm quen ít nhất hai người mới và giữ liên hệ sau buổi gặp.
 
 ## Trải nghiệm cá nhân
 
-* **Sự thay đổi trong nhận thức:**
-  * Bước ra khỏi hội trường, tôi cảm thấy nhẹ nhõm thay vì lo âu. Điều đọng lại không phải là lời động viên chung chung kiểu *"đừng lo về AI"*, mà là góc nhìn rõ ràng về những giá trị AI chưa thể thay thế: khả năng phán đoán chuẩn xác, tư duy hệ thống, tinh thần trách nhiệm và niềm tự hào nghề nghiệp.
-* **Hành động cụ thể ngay trong tuần:**
-  * Bước đầu tiên tôi thực hiện ngay trong tuần này là vẽ lại sơ đồ kiến trúc cho dự án hiện tại và rà soát kỹ từng phần mã nguồn mà trước đây tôi đã để AI viết giúp.
+* **Giá trị của việc học cùng cộng đồng:**
+  * Rời buổi Watch Party, ngoài việc cập nhật xu hướng công nghệ mới nhất, bài học lớn nhất đối với tôi nằm ở *cách học*: cùng một bài keynote, nhưng xem một mình ở nhà và xem cùng hơn 300 người trong cộng đồng là hai trải nghiệm hoàn toàn khác biệt.
+* **Bước hành động đầu tiên trong tuần:**
+  * Việc đầu tiên tôi làm ngay trong tuần này là kiểm tra lại toàn bộ dự án AI Agent cá nhân theo ba trụ cột: **logging, chuẩn hóa dữ liệu và ước tính chi phí**.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![Navigating the Future of Cloud & AI in Vietnam](/images/4-Event/event2.jpg)
+![AWS Cloud & AI Day 2026 HCMC Watch Party](/images/4-Event/event2.jpg)
 
-> Tổng thể, buổi chia sẻ của Dr. Werner Vogels đã giúp tôi nhìn nhận lại vai trò của kỹ sư trong kỷ nguyên AI: tốc độ sinh code chỉ là công cụ hỗ trợ, còn giá trị thật nằm ở việc thấu hiểu workload, thiết kế hệ thống bền vững và chịu trách nhiệm đến cùng cho từng dòng code đưa lên vận hành.
+> Tổng thể, buổi Watch Party tại tòa nhà Bitexco giúp tôi nhận ra rằng giá trị thực sự không chỉ đến từ sân khấu chính tại Hà Nội, mà còn từ những cuộc thảo luận thẳng thắn bên lề với cộng đồng—nhắc tôi luôn đặt yếu tố vận hành thực tế, dữ liệu sạch và chi phí ngay từ bước thiết kế đầu tiên.

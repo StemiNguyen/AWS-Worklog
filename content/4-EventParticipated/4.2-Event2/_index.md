@@ -1,74 +1,76 @@
 ---
 title: "Event 2"
-date: 2026-10-02
+date: 2026-09-29
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
 
-# EVENT RECAP: NAVIGATING THE FUTURE OF CLOUD & AI IN VIETNAM
+# EVENT RECAP: AWS CLOUD AND AI DAY HANOI 2026 (HCMC WATCH PARTY)
 
 ### Event Purpose
 
-The **"Navigating the Future of Cloud & AI in Vietnam"** session featuring **Dr. Werner Vogels** (Amazon's Chief Technology Officer) was held to:
-* **Address the Future of Software Engineering in the AI Era:** Tackle the pressing question for students and developers alike—*"Will AI replace programmers?"*—with candid engineering perspective rather than hype.
-* **Share Real-World Cloud Architecture & Operational Lessons:** Draw on Amazon's scaling history, database evolution, and resilience practices to illustrate how real-world workloads shape technology decisions.
-* **Define the "Renaissance Developer":** Outline the human traits, systems thinking, and accountability required for software engineers to remain indispensable alongside AI coding tools.
+When **AWS Cloud and AI Day Hanoi 2026** took place in Hanoi, I could not fly up to attend in person. Instead, I joined the **Ho Chi Minh City Watch Party** at the AWS office (26th/36th Floor, Bitexco Financial Tower), hosted by the **AWS Study Group** community, to:
+* **Follow Technological Advances Live:** Catch the latest AWS cloud infrastructure announcements and breakthroughs in Generative AI and Agentic AI alongside the local builder community.
+* **Learn How Enterprises Move from PoC to Production:** Understand practical roadmaps, cost optimization strategies, and operational lessons for running AI workloads reliably at scale.
+* **Connect & Discuss with Local Builders:** Turn passive livestream viewing into active peer discussions and candid roundtable conversations with Solutions Architects and fellow developers.
 
 ## Event Overview
 
-* **Date, Location, and Atmosphere:**
-  * **Date:** October 2, 2026.
-  * **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Sai Gon Ward, Ho Chi Minh City.
-  * The auditorium was packed with students and engineers furiously taking notes. Whenever Dr. Werner Vogels addressed AI and the evolving role of programmers, the entire room grew noticeably quieter.
+* **Venue, Scale, and Atmosphere:**
+  * **Location:** AWS Office, 26th/36th Floor, Bitexco Financial Tower, Ho Chi Minh City.
+  * The room was packed with **over 300 builders** who had set aside their daily work for the full day.
+  * The vibe was warm and energetic—every time the livestream cut to an intermission, everyone immediately turned to discuss what they had just heard. At first I just wanted to watch the broadcast and soak in the atmosphere, yet the most valuable moments ended up coming from those casual break-time conversations and roundtable exchanges.
 
-* **Core Discussion Themes:**
-  * **The Peak-Shopping-Day Outage & Workload-Driven Design:** How an early holiday-rush outage forced Amazon to rethink its database choices based on real query patterns.
-  * **Operational Discipline & System Resilience:** Why averages mislead engineers and how Amazon prepares for inevitable failures.
-  * **The "Renaissance Developer" & AI as a Natural-Language Compiler:** The five traits that differentiate durable engineers from replaceable code typists.
-  * **Challenging Legacy Habits:** Grace Hopper's warning against *"we've always done it this way"*.
+* **Program Agenda (Livestream from Hanoi & Local Watch Party Discussions):**
+  * **Morning Keynote Session:**
+    * AWS Vietnam leadership (Mr. Eric Yeo) and international experts reviewed the digital transformation landscape and shared market surveys on AI adoption readiness in Vietnam.
+    * Representative enterprise and startup case studies were presented by **Techcombank** (AI-First strategy) and **Diaflow** (orchestrating AI Agents on AWS).
+  * **Afternoon Breakout Tracks & Local Roundtables:**
+    * *Track 1 – AI & Data Innovation:* Amazon Bedrock, Vector Databases, advanced RAG workflows, and Agentic AI.
+    * *Track 2 – Cloud Architecture & Modern Infrastructure:* Infrastructure optimization, FinOps, Platform Engineering, and Serverless.
+    * *Track 3 – Security & Governance:* Risk mitigation, IAM governance for Agentic AI, and enterprise data protection.
+    * *HCMC Watch Party Roundtable Discussions:* Solutions Architects and developers on-site spoke candidly about the real-world roadblocks of taking an AI Agent from PoC into production and practical ways to keep cloud costs under control.
 
 ## Key Takeaways
 
-### The Peak-Shopping-Day Outage & Workload-Driven Architecture
-* Dr. Werner Vogels recounted an early Amazon outage during the peak holiday shopping season when their relational database was overwhelmed, causing a day-long disruption and massive losses.
-* When the software vendor pointed out that Amazon had pushed the database far beyond its design limits, Vogels candidly acknowledged they were right.
-* Instead of applying band-aid fixes, Amazon's engineering team stepped back to measure how the system was actually being used. Discovering that most queries were simple key-value lookups—not complex relational joins—led directly to the creation of **Dynamo**, and eventually **Amazon DynamoDB**.
+### The Rise of Agentic AI
+* Moving beyond basic LLM text generation or standard Q&A chatbots, the primary focus was **Agentic AI**—autonomous agents capable of analyzing goals, invoking APIs, querying internal databases, and executing multi-agent orchestration to complete complex workflows.
+* Identity and Access Management (IAM) boundaries for these agents have become critical to prevent unintended actions and sensitive data leakage.
 
-### Operational Discipline
-* Relying on averages is an easy way to fool yourself, because averages mask the terrible experience of users at the extreme ends (tail latency).
-* Engineers must embrace the mindset that **"everything fails all the time"**. Amazon reinforces this through proactive resilience drills—deliberately shutting down parts of live infrastructure to verify that systems recover gracefully.
+### Transitioning from PoC to Production (Operational Maturity)
+* Many teams get stuck at the Proof of Concept (PoC) stage because they lack a Day-2 Operations strategy.
+* Safely running AI in production requires:
+  * **FinOps for AI:** Tracking and forecasting token usage and GPU compute expenses.
+  * **Observability:** Monitoring latency, accuracy drift, and hallucinations in real time.
+  * **AI Guardrails:** Comprehensive input and output safety filters.
 
-### The "Renaissance Developer"
-* Programmers will not become obsolete if they evolve around five core traits:
-  * **Curiosity** to keep exploring how systems work underneath.
-  * **Systems thinking** to understand end-to-end interactions rather than isolated components.
-  * **Ownership** over the reliability, security, and correctness of shipped software.
-  * **Broad knowledge paired with deep expertise** across the technology stack.
-  * **Communication skills** to clarify ambiguous problems and explain technical trade-offs.
-* He compared AI to a **"natural-language compiler"**—incredibly fast at generating code, yet prone to inaccuracies, meaning its output always requires rigorous human verification.
+### Data as the Decisive Launchpad (Data Foundation)
+* AI models are only as capable as the data behind them. A clean, modern data foundation (Data Lakehouse, distributed connectors, integrated Vector Search) is an essential prerequisite before scaling AI capabilities.
 
-### Beware of "We've Always Done It This Way"
-* Closing with Grace Hopper's famous warning about the most dangerous phrase in the language, Dr. Werner Vogels reminded engineers to periodically audit and refresh how they learn, design, and write code.
+### The Role of Platform Engineering
+* Infrastructure teams are shifting toward Internal Developer Platforms (IDPs), giving product teams self-service access to cloud resources and AI runtimes while enforcing consistent engineering guardrails.
 
-## Lessons Applied to My Work
+### The Reality in Vietnam
+* AI adoption among Vietnamese enterprises sits at roughly 26% (with banking leading at over 40%). While early adopters see promising revenue and efficiency gains, the biggest bottlenecks remain **the lack of standardized ROI measurement frameworks** and **a shortage of specialized Data/AI talent**.
 
-Following the talk, I set five concrete commitments to improve my own engineering habits:
-1. **AI Writes the Code, I Own the Responsibility:** Never commit a single line of AI-generated code I cannot explain. Before accepting it, I must check edge cases, security vulnerabilities, and performance bottlenecks.
-2. **See the Whole System, Not Just Isolated Features:** Take a personal project, map out the complete data flow from the UI down to the database, and ask: *what happens if this single component fails?* Major outages almost always stem from unchecked assumptions.
-3. **Understand the Real Workload Before Picking the Tech Stack:** Stop picking tools purely because they are trending. List the exact query patterns and data-processing needs of an application before selecting a database or framework.
-4. **Take Communication Skills Seriously:** Treat communication as a core engineering skill—uncovering the real problem behind vague requirements, explaining technical trade-offs to non-technical stakeholders, writing concise documentation, and presenting more often in group projects.
-5. **Audit Architecture and AI-Assisted Code Regularly:** Avoid falling into legacy routines by redrawing architecture diagrams and reviewing existing AI-assisted codebases with fresh eyes.
+## 4 Lessons I'm Applying to My Own Work
+
+Hearing practitioners break down real-world roadblocks at the Watch Party roundtables hit much harder than reading slides alone, leading me to four immediate changes for my own projects:
+1. **A Working Demo Is Just the Starting Line:** Listening to real deployment stories highlighted how wide the gap is between an AI Agent running smoothly on a local machine and operating reliably in production. For my side project, I plan to add what I previously overlooked: logging to trace every agent action, tightened access permissions (least privilege), and monitoring to detect when the agent makes a mistake.
+2. **Data Defines the Ceiling of What AI Can Do:** The keynote's emphasis on data foundations made me take an honest look at my current project—my data is scattered with inconsistent naming conventions. Before upgrading models or trying to make the agent "smarter," I will consolidate and standardize my dataset first.
+3. **Cost Is an Architectural Concern, Not an Afterthought:** Previously, I only cared about getting features to work. The discussions showed me that serious engineers factor costs directly into architecture diagrams rather than getting surprised by the monthly bill. I will start estimating costs for every project—even learning ones—and comparing estimates against actual 30-day usage.
+4. **Don't Hesitate to Start a Conversation at Events:** Although I am naturally hesitant to strike up conversations with strangers, I pushed myself to ask a few builders sitting nearby about their work. Those chats gave me far more practical perspective than grinding through documentation alone at home. My goal for upcoming events is to meet at least two new people and follow up afterward.
 
 ## Personal Experience
 
-* **Mindset Shift:**
-  * I walked out of the auditorium feeling far more relieved than anxious. The takeaway was not a hollow reassurance to *"stop worrying about AI,"* but a clear picture of what AI still cannot replace: sound judgment, systems thinking, accountability, and professional pride.
+* **Community vs. Watching Alone:**
+  * I walked away caught up on where the industry is heading, yet my biggest takeaway was about *how* we learn: watching the exact same keynote alone at home versus watching it in a room full of over 300 peers yields two completely different experiences.
 * **Immediate Next Steps:**
-  * My first step this week is to redraw the architecture diagram for my current project and audit every piece of code I previously let AI write for me.
+  * My first step this week is to audit my personal AI Agent project against those three production pillars: **logging, data standardization, and cost estimation**.
 
 #### Event Photos
-![Navigating the Future of Cloud & AI in Vietnam](/images/4-Event/event2.jpg)
+![AWS Cloud & AI Day 2026 HCMC Watch Party](/images/4-Event/event2.jpg)
 
-> Overall, listening to Dr. Werner Vogels reframed how I view AI-assisted engineering: speed is helpful, but true engineering value comes from understanding the real workload, designing resilient systems, and taking full ownership of every line deployed.
+> Overall, attending the HCMC Watch Party at Bitexco showed me that real learning happens not just from the main-stage keynote, but from candid roundtable discussions and peer conversations—reminding me to design for production, data quality, and cost right from day one.

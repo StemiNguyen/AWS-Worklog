@@ -1,76 +1,72 @@
 ---
 title: "Event 1"
-date: 2026-09-29
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
 
-# TỔNG KẾT SỰ KIỆN: AWS CLOUD AND AI DAY HANOI 2026 (HCMC WATCH PARTY)
+# TỔNG KẾT SỰ KIỆN: BUILDRATHON 2026 KICK-OFF – CODE THE FUTURE WITH CMC GLOBAL
 
 ### Mục Đích Của Sự Kiện
 
-Khi sự kiện **AWS Cloud and AI Day Hanoi 2026** diễn ra tại Hà Nội, tôi không thể bay ra tham dự trực tiếp nên đã đăng ký tham gia buổi **Watch Party tại TP. Hồ Chí Minh** ở văn phòng AWS (tầng 26/36, tòa nhà Bitexco Financial Tower) do cộng đồng **AWS Study Group** tổ chức, với mục tiêu:
-* **Cập nhật trực tiếp bước tiến công nghệ:** Theo dõi các giải pháp hạ tầng đám mây mới nhất cùng những đột phá về Generative AI và Agentic AI trên nền tảng AWS cùng cộng đồng builder tại TP.HCM.
-* **Nắm bắt lộ trình chuyển dịch từ PoC sang Production:** Học hỏi kinh nghiệm thực tiễn về triển khai AI vào vận hành thực tế, tối ưu chi phí và bài toán hiệu quả đầu tư (ROI).
-* **Giao lưu và thảo luận tại chỗ:** Biến việc xem livestream thành các cuộc trao đổi trực tiếp, cởi mở với các Solutions Architect và đồng nghiệp cùng tham dự tại văn phòng AWS.
+Sáng thứ Bảy ngày 26/09/2026, tôi đã tham dự sự kiện khởi động **Buildrathon 2026 Kick-Off Event** nằm trong khuôn khổ chương trình **First Cloud AI Journey (FCAJ)**, do **AWS** và **CMC Global** đồng tổ chức với chủ đề **"Code The Future With CMC Global"**. Chương trình hướng tới các mục tiêu:
+* **Kết nối sinh viên với chuyên gia trong ngành:** Mở ra không gian giao lưu trực tiếp giữa người học công nghệ với đội ngũ quản lý chương trình và kỹ sư giàu kinh nghiệm từ AWS và CMC Global.
+* **Chuyển dịch từ lý thuyết sang làm sản phẩm thực tế:** Truyền cảm hứng để các bạn trẻ bước ra khỏi việc tiếp thu kiến thức trên giấy, bắt tay xây dựng những sản phẩm phần mềm có giá trị ứng dụng cao trên AWS.
+* **Khởi động lộ trình rèn luyện dài hạn:** Giới thiệu hành trình **Buildrathon 2026**, chia sẻ tư duy thiết kế bot qua phần talkshow chuyên môn và rèn luyện kỹ năng phỏng vấn kỹ thuật.
 
 ## Tổng quan về sự kiện
 
-* **Địa điểm, Quy mô và Không khí:**
-  * **Địa điểm:** Văn phòng AWS, tầng 26/36, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh.
-  * Căn phòng chật kín **hơn 300 builders** sẵn sàng gác lại công việc thường ngày để tham dự trọn vẹn cả ngày.
-  * Không khí diễn ra ấm cúng nhưng rất sôi nổi: hễ màn hình livestream chuyển sang giờ giải lao là mọi người xung quanh lập tức quay sang thảo luận về những nội dung vừa nghe. Ban đầu tôi chỉ định đến xem livestream và cảm nhận không khí, nhưng hóa ra giá trị lớn nhất lại đến từ chính những cuộc trò chuyện bên lề đó.
+* **Thời gian, Địa điểm và Không khí:**
+  * **Thời gian:** 09:00 – 12:00, Thứ Bảy ngày 26/09/2026.
+  * **Địa điểm:** Văn phòng AWS Việt Nam, tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh.
+  * Không gian chuyên nghiệp tại tòa nhà biểu tượng của TP.HCM tạo nên bầu không khí trang trọng, sôi nổi và tiếp thêm rất nhiều động lực cho các đội tham dự.
 
-* **Cấu trúc chương trình (Livestream từ Hà Nội & Thảo luận tại Watch Party TP.HCM):**
-  * **Phiên toàn thể (Keynote) buổi sáng:**
-    * Đại diện AWS Việt Nam (ông Eric Yeo) và các chuyên gia quốc tế điểm lại bức tranh chuyển đổi số và công bố khảo sát mới nhất về mức độ sẵn sàng ứng dụng AI tại Việt Nam.
-    * Các câu chuyện thực tế (Case Studies) tiêu biểu từ **Techcombank** (chiến lược AI-First) và startup **Diaflow** (điều phối AI Agent trên AWS).
-  * **Các phân ban chuyên đề (Breakout Tracks) & Thảo luận bàn tròn (Roundtable):**
-    * *Track 1 – AI & Data Innovation:* Đi sâu vào Amazon Bedrock, Vector Databases, quy trình RAG nâng cao và Agentic AI.
-    * *Track 2 – Cloud Architecture & Modern Infrastructure:* Tối ưu hạ tầng, FinOps, Platform Engineering và Serverless.
-    * *Track 3 – Security & Governance:* Kiểm soát rủi ro, phân quyền IAM cho Agentic AI và bảo vệ dữ liệu doanh nghiệp.
-    * *Phiên thảo luận bàn tròn tại Watch Party:* Các Solutions Architect và lập trình viên chia sẻ rất thẳng thắn về thực tế đưa AI Agent từ bản thử nghiệm (PoC) lên vận hành thật (production) cùng những cách tối ưu chi phí cloud thực tế.
+* **Diễn giả và Điều phối:**
+  * **Anh Lữ Thiện (Thien Lu):** Quản lý chương trình FCAJ.
+  * **Anh Bùi Nhật Trường (Truong Bui):** Trưởng nhóm kỹ thuật (Technical Leader) tại CMC Global.
+  * **Anh Phạm Văn Phong (Phong Pham):** Quản lý chương trình FCAJ.
+  * Cùng sự hỗ trợ điều phối chương trình từ **anh Nguyễn Gia Hùng**.
+
+* **Cấu trúc chương trình:**
+  * **09:00 – 09:30 | Buildrathon Kickoff:** Giới thiệu mô hình hành trình kéo dài 6 tháng, mục tiêu chương trình và 5 đề bài dự án thực tế.
+  * **09:30 – 11:15 | Talkshow – "The Thinking Behind Building The Bot":** Phần chia sẻ của anh Bùi Nhật Trường (CMC Global) về tư duy thiết kế kiến trúc và giải quyết bài toán khi xây dựng các hệ thống bot thông minh.
+  * **11:15 – 12:00 | Mock-Interview:** Phiên phỏng vấn thử giúp người tham dự cọ xát với tình huống tuyển dụng thực tế và nhận góp ý trực tiếp về cách trình bày kỹ thuật.
 
 ## Những điều tôi học được từ sự kiện
 
-### Sự trỗi dậy của Agentic AI
-* Không còn dừng lại ở việc dùng LLM để sinh văn bản hay chatbot hỏi-đáp thông thường, trọng tâm năm nay là **Agentic AI** — các AI agent có khả năng tự phân tích mục tiêu, gọi API, truy vấn cơ sở dữ liệu nội bộ và phối hợp đa tác vụ (multi-agent orchestration) để xử lý các quy trình phức tạp.
-* Bài toán phân quyền (IAM) cho các tác nhân AI trở thành ưu tiên sống còn nhằm ngăn chặn hành động ngoài ý muốn và lộ lọt dữ liệu nhạy cảm.
+### Mô hình hành trình dài hạn 6 tháng thay vì hackathon ngắn ngày
+* Khác với những cuộc thi hackathon ngắn hạn chỉ diễn ra trong vài ngày cuối tuần, **Buildrathon 2026** được thiết kế như một chặng đường rèn luyện chuyên sâu kéo dài suốt **6 tháng**.
+* Lộ trình này giúp các đội có đủ thời gian phân tích yêu cầu bài bản, thiết kế kiến trúc đám mây chỉn chu và hoàn thiện sản phẩm thực tế thay vì chỉ làm bản thử nghiệm vội vàng.
 
-### Chuyển dịch từ PoC sang Production (Operational Maturity)
-* Nhiều doanh nghiệp bị mắc kẹt ở giai đoạn PoC do thiếu chiến lược vận hành lâu dài (Day-2 Operations).
-* Để đưa AI vào production an toàn, cần thiết lập đồng bộ:
-  * **FinOps cho AI:** Theo dõi và dự báo chi phí token cũng như tài nguyên GPU.
-  * **Observability:** Giám sát độ trễ, hiện tượng suy giảm độ chính xác (drift) và ảo giác (hallucination) theo thời gian thực.
-  * **AI Guardrails:** Bộ lọc an toàn cho dữ liệu đầu vào và đầu ra.
+### Bám sát bài toán thực tiễn với AWS Cloud & AI
+* Trọng tâm của chương trình là vận dụng dịch vụ AWS Cloud và AI để giải quyết trực tiếp **5 đề bài dự án gắn với nhu cầu doanh nghiệp**, kết hợp cùng tư duy xây dựng hệ thống qua chủ đề *"The Thinking Behind Building The Bot"*.
+* Thông điệp cốt lõi từ các diễn giả rất rõ ràng: không dừng lại ở việc học Cloud và AI để tích lũy lý thuyết trên giấy — hãy tạo ra sản phẩm chạy được, tìm kiếm những người đồng đội gắn bó lâu dài và tạo dấu ấn thực sự.
 
-### Dữ liệu là bệ phóng quyết định (Data Foundation)
-* Mô hình AI chỉ thông minh khi được nuôi dưỡng bởi nguồn dữ liệu chất lượng. Một nền tảng dữ liệu hiện đại (Data Lakehouse, kết nối dữ liệu phân tán, tích hợp Vector Search) là điều kiện tiên quyết trước khi muốn mở rộng năng lực AI.
+### Tư duy thực chiến và khả năng trình bày kỹ thuật
+* Kiến thức kỹ thuật chỉ thực sự phát huy giá trị khi được đưa vào giải quyết các bài toán vận hành và nghiệp vụ cụ thể.
+* Việc kết hợp thêm phiên **Mock-Interview** ngay sau talkshow nhắc nhở tôi rằng kỹ sư không chỉ cần biết xây dựng hệ thống mà còn phải trình bày mạch lạc lý do lựa chọn kiến trúc trước nhà tuyển dụng.
 
-### Vai trò của Platform Engineering
-* Nhóm hạ tầng đang dịch chuyển sang xây dựng Internal Developer Platforms (IDP), giúp đội ngũ sản phẩm tự phục vụ (self-service) tài nguyên cloud và môi trường AI mà vẫn tuân thủ các tiêu chuẩn kỹ thuật và bảo mật chung.
+### Sức mạnh gắn kết cộng đồng và làm việc nhóm
+* Việc vượt qua tâm lý e dè ban đầu để lập đội thi, trao đổi chuyên môn liên nhóm và kết nối với các mentor trong cộng đồng FCAJ cho thấy môi trường đồng hành đóng vai trò rất lớn trong việc duy trì động lực suốt chặng đường dài.
 
-### Bức tranh thực tế tại Việt Nam
-* Tỷ lệ doanh nghiệp Việt ứng dụng AI đạt khoảng 26% (ngành ngân hàng dẫn đầu với hơn 40%). Dù đa số doanh nghiệp tiên phong ghi nhận tín hiệu tích cực về doanh thu và hiệu suất, rào cản lớn nhất vẫn là **thiếu khung đo lường ROI chuẩn xác** và **thiếu hụt nhân sự chuyên sâu về Data/AI**.
+## Bài học áp dụng vào công việc
 
-## 4 bài học áp dụng ngay vào công việc
-
-Nghe các kỹ sư đi trước phân tích thẳng các vướng mắc thực tế tại bàn tròn mang lại tác động mạnh hơn nhiều so với việc chỉ đọc slide. Tôi rút ra 4 thay đổi cụ thể cho dự án của mình:
-1. **Bản demo chạy được mới chỉ là vạch xuất phát:** Khoảng cách từ một AI Agent chạy mượt trên máy cá nhân đến khi vận hành ổn định trên production là rất lớn. Với dự án cá nhân của mình, tôi sẽ bổ sung những phần trước đây hay bỏ qua: ghi log truy vết mọi hành động của agent, siết quyền truy cập theo nguyên tắc tối thiểu (least privilege) và thiết lập giám sát để phát hiện khi agent xử lý sai.
-2. **Dữ liệu quyết định trần năng lực của AI:** Bài học về nền tảng dữ liệu khiến tôi nhìn thẳng vào dự án hiện tại — dữ liệu còn phân tán và quy ước đặt tên thiếu đồng nhất. Ngay trong tuần này, tôi sẽ gom gọn và chuẩn hóa lại bộ dữ liệu trước khi nghĩ đến việc nâng cấp mô hình hay làm agent "thông minh hơn".
-3. **Chi phí là bài toán kiến trúc, không phải việc tính sau:** Trước đây tôi chỉ quan tâm làm sao cho hệ thống chạy được. Các buổi thảo luận nhắc tôi rằng kỹ sư chuyên nghiệp phải đưa bài toán chi phí vào ngay lúc vẽ sơ đồ kiến trúc thay vì đợi cuối tháng mới giật mình với hóa đơn. Tôi sẽ tập thói quen ước tính chi phí cho mọi dự án — kể cả dự án học tập — và đối chiếu với mức sử dụng thực tế sau 30 ngày.
-4. **Đừng ngại bắt chuyện tại sự kiện:** Bản thân tôi vốn khá ngại bắt chuyện với người lạ, nhưng lần này tôi chủ động hỏi thăm công việc của vài người ngồi cạnh. Những cuộc trò chuyện ngắn đó mang lại góc nhìn thực tế hơn rất nhiều so với việc tự cày tài liệu ở nhà. Mục tiêu của tôi ở các sự kiện tới là làm quen ít nhất hai người mới và giữ liên hệ sau buổi gặp.
+Sau buổi sáng khởi động, tôi rút ra 4 nguyên tắc cụ thể để áp dụng vào công việc thực tập và dự án:
+1. **Triển khai sản phẩm hoàn chỉnh đầu cuối:** Vận dụng trực tiếp các dịch vụ AWS và AI vào khâu phân tích yêu cầu, thiết kế kiến trúc và phát triển sản phẩm thực tế thay vì chỉ dừng ở các bài lab rời rạc.
+2. **Điều phối và giữ kỷ luật làm việc nhóm:** Thiết lập quy trình phối hợp mạch lạc, phân công rõ ràng và duy trì tinh thần hỗ trợ lẫn nhau trong suốt quá trình làm dự án dài hạn.
+3. **Tận dụng mạng lưới mentor và cộng đồng kỹ thuật:** Chủ động duy trì trao đổi chuyên môn với bạn bè cùng chương trình và các chuyên gia AWS để tham vấn giải pháp mỗi khi gặp vướng mắc.
+4. **Dám bước ra khỏi vùng an toàn:** Những bước tiến đáng giá luôn bắt đầu từ việc gạt bỏ sự do dự để đón nhận thử thách mới và sẵn sàng cọ xát qua các buổi phỏng vấn thử.
 
 ## Trải nghiệm cá nhân
 
-* **Giá trị của việc học cùng cộng đồng:**
-  * Rời buổi Watch Party, ngoài việc cập nhật xu hướng công nghệ mới nhất, bài học lớn nhất đối với tôi nằm ở *cách học*: cùng một bài keynote, nhưng xem một mình ở nhà và xem cùng hơn 300 người trong cộng đồng là hai trải nghiệm hoàn toàn khác biệt.
-* **Bước hành động đầu tiên trong tuần:**
-  * Việc đầu tiên tôi làm ngay trong tuần này là kiểm tra lại toàn bộ dự án AI Agent cá nhân theo ba trụ cột: **logging, chuẩn hóa dữ liệu và ước tính chi phí**.
+* **Không khí truyền cảm hứng và định hướng rõ nét:**
+  * Được tham dự buổi khởi động ngay tại văn phòng AWS Việt Nam ở tòa nhà Bitexco mang lại cho tôi nhiều cảm xúc hứng khởi. Những chia sẻ thẳng thắn từ chuyên gia CMC Global và AWS giúp tôi định hình rõ hơn lộ trình phát triển năng lực nghề nghiệp.
+* **Tinh thần đồng đội:**
+  * Đồng hành cùng những người bạn cùng chí hướng tại văn phòng AWS giúp tôi thấm thía rằng dù làm việc với Cloud hay AI, yếu tố quyết định thành công trên chặng đường dài vẫn là những người đồng đội tận tâm, sẵn sàng sát cánh cùng nhau.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![AWS Cloud & AI Day 2026 HCMC Watch Party](/images/4-Event/event1.jpg)
+![Buildrathon 2026 Kick-Off Event – Code The Future With CMC Global](/images/4-Event/event1.jpg)
 
-> Tổng thể, buổi Watch Party tại tòa nhà Bitexco giúp tôi nhận ra rằng giá trị thực sự không chỉ đến từ sân khấu chính tại Hà Nội, mà còn từ những cuộc thảo luận thẳng thắn bên lề với cộng đồng—nhắc tôi luôn đặt yếu tố vận hành thực tế, dữ liệu sạch và chi phí ngay từ bước thiết kế đầu tiên.
+> Tổng thể, sự kiện Buildrathon 2026 Kick-Off không chỉ bổ sung góc nhìn thực tế về thiết kế hệ thống và xây dựng bot, mà còn giúp tôi củng cố tư duy làm sản phẩm thật, tinh thần đồng đội và động lực hiện thực hóa kiến thức Cloud/AI thành ứng dụng hoàn chỉnh.

@@ -1,71 +1,74 @@
 ---
 title: "Event 3"
-date: 2026-10-24
+date: 2026-10-02
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
 
-# TỔNG KẾT SỰ KIỆN: FIRST CLOUD AI JOURNEY MEETUP
+# TỔNG KẾT SỰ KIỆN: NAVIGATING THE FUTURE OF CLOUD & AI IN VIETNAM
 
 ### Mục Đích Của Sự Kiện
 
-Buổi meetup **First Cloud AI Journey** vào sáng thứ Bảy ngày 24/10/2026 được tổ chức nhằm:
-* **Chia sẻ góc nhìn triển khai thực tế:** Quy tụ các Tech Lead và kỹ sư đang trực tiếp vận hành hệ thống để chia sẻ cách đưa Cloud và AI Agent vào môi trường production.
-* **Trình diễn các kịch bản ứng dụng AWS & AI:** Giới thiệu từ hệ thống tổng đài Voice AI tiếng Việt độ trễ thấp, bảo mật hạ tầng theo hướng shift-left cho đến **Amazon Bedrock AgentCore** và các AI Agent chạy liên tục (**Kiro Crew**).
-* **Kết nối cộng đồng kỹ sư:** Tạo không gian gần gũi để sinh viên và người học Cloud trao đổi trực tiếp với các chuyên gia trong phiên Q&A, từ đó rèn luyện tư duy kỹ thuật chuẩn production.
+Buổi chia sẻ **"Navigating the Future of Cloud & AI in Vietnam"** với diễn giả **Dr. Werner Vogels** (Giám đốc Công nghệ – CTO của Amazon) được tổ chức nhằm:
+* **Giải đáp tương lai nghề kỹ sư phần mềm trong kỷ nguyên AI:** Trả lời thẳng thắn câu hỏi mà sinh viên và lập trình viên đều trăn trở — *"Liệu AI có thay thế lập trình viên?"* — bằng góc nhìn thực tế thay vì những lời trấn an sáo rỗng.
+* **Chia sẻ bài học thực tế về kiến trúc Cloud và vận hành:** Rút ra từ chính lịch sử mở rộng hệ thống, thiết kế cơ sở dữ liệu và kỷ luật vận hành của Amazon để cho thấy tải trọng thực tế (workload) quyết định việc chọn công nghệ như thế nào.
+* **Định hình chân dung "Renaissance Developer":** Chỉ ra những phẩm chất cốt lõi, tư duy hệ thống và tinh thần chịu trách nhiệm giúp kỹ sư phần mềm giữ vững giá trị khi làm việc cùng công cụ AI.
 
 ## Tổng quan về sự kiện
 
 * **Thời gian, Địa điểm và Không khí:**
-  * **Thời gian:** 09:00 – 12:00, Thứ Bảy ngày 24/10/2026.
+  * **Thời gian:** Ngày 02/10/2026.
   * **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh.
-  * Không khí buổi gặp gỡ rất cởi mở và gần gũi, nhưng cứ hễ bắt đầu phần demo trực tiếp hoặc Q&A là cả phòng lại im phăng phắc và tập trung ghi chép.
+  * Khán phòng chật kín sinh viên và kỹ sư chăm chú ghi chép. Mỗi khi Dr. Werner Vogels nhắc tới AI và tương lai nghề lập trình, cả hội trường lại trở nên im ắng rõ rệt để lắng nghe từng ý.
 
-* **Cấu trúc chương trình (5 phiên liên tiếp trong 3 giờ):**
-  * **Phiên 1 – Tổng đài Voice AI tiếng Việt trên AWS:** Phân tích bài toán độ trễ trong giao tiếp thoại và trình diễn demo trực tiếp AI gọi điện thoại thực tế bằng tiếng Việt để phỏng vấn sàng lọc vòng đầu cho vị trí Cloud Engineer.
-  * **Phiên 2 & 3 – Bảo mật Cloud và Hạ tầng:**
-    * *Quản trị đa tài khoản (Cross-Account):* Chia sẻ tài nguyên trong AWS Organization với ranh giới phân quyền (permission boundaries) chặt chẽ để không người dùng nào vượt quá phạm vi cho phép.
-    * *Dịch chuyển bảo mật hạ tầng sang trái (Shift-Left Security):* Quét Infrastructure-as-Code (IaC) ngay tại bước Pull Request và triển khai adversarial user-persona agent để rà soát môi trường staging trước khi đưa lên production.
-  * **Phiên 4 – Đưa AI Agent lên Production với Amazon Bedrock AgentCore:** Chia sẻ cách vận hành Agent trong môi trường thực tế và quản lý bộ nhớ bằng cách tách biệt bộ nhớ ngắn hạn (short-term) và bộ nhớ dài hạn (long-term) nhằm giữ đúng ngữ cảnh người dùng.
-  * **Phiên 5 – Kiro Crew & Phiên Q&A bế mạc:** Giới thiệu mô hình chạy các AI Agent liên tục để hỗ trợ code review và kiểm tra hệ thống, nối tiếp bằng phần Q&A thực chiến về xử lý tràn context window, theo dõi chi phí token, cắt tỉa bộ nhớ cũ và thiết lập guardrails an toàn.
+* **Các chủ đề trọng tâm:**
+  * **Sự cố ngày mua sắm cao điểm & Thiết kế theo Workload:** Bài học quá tải cơ sở dữ liệu quan hệ thời kỳ đầu của Amazon và cách họ thiết kế lại dựa trên hành vi truy vấn thực tế.
+  * **Kỷ luật vận hành và Khả năng phục hồi (Resilience):** Lý do không nên tin vào số liệu trung bình và cách Amazon chủ động diễn tập sự cố.
+  * **Hình mẫu "Renaissance Developer" & AI như trình biên dịch ngôn ngữ tự nhiên:** 5 phẩm chất giúp kỹ sư luôn giữ vai trò trung tâm.
+  * **Cảnh giác trước lối mòn tư duy:** Lời nhắc của Grace Hopper về câu nói nguy hiểm *"we've always done it this way"*.
 
 ## Những điều tôi học được từ sự kiện
 
-### Voice AI đã bước ra khỏi trang slide
-* Trong các ứng dụng giao tiếp bằng giọng nói, chỉ một độ trễ nhỏ cũng khiến cuộc hội thoại mất tự nhiên.
-* Màn demo AI gọi điện phỏng vấn sàng lọc ứng viên bằng tiếng Việt một cách mượt mà đã chứng minh công nghệ này đã sẵn sàng cho môi trường vận hành thực tế chứ không còn chỉ nằm trên lý thuyết.
+### Sự cố ngày mua sắm cao điểm & Kiến trúc bám sát Workload
+* Dr. Werner Vogels kể lại một sự cố thời kỳ đầu của Amazon vào mùa mua sắm cao điểm khi cơ sở dữ liệu quan hệ bị quá tải, gây gián đoạn suốt cả ngày và thiệt hại lớn.
+* Khi nhà cung cấp phần mềm chỉ ra rằng Amazon đã đẩy sản phẩm vượt quá giới hạn thiết kế, Vogels thẳng thắn thừa nhận họ đúng.
+* Thay vì vá lỗi tạm thời, đội ngũ kỹ sư Amazon đã lùi lại một bước để đo lường cách hệ thống thực sự được sử dụng. Khi nhận ra phần lớn truy vấn chỉ là tra cứu key-value đơn giản chứ không cần cơ sở dữ liệu quan hệ nặng nề, họ đã tạo ra **Dynamo** và sau đó là **Amazon DynamoDB**.
 
-### Đưa bảo mật lên đầu quy trình và siết chặt phân quyền
-* Cả hai phiên về bảo mật đều hội tụ ở một nguyên tắc cốt lõi: **phát hiện rủi ro càng sớm thì chi phí khắc phục càng thấp**.
-* Việc kết hợp ranh giới quyền hạn trong AWS Organization, quét IaC ngay ở bước Pull Request và dùng agent giả lập kiểm thử trên staging giúp chặn đứng sai sót cấu hình trước khi lên production.
+### Kỷ luật vận hành (Operational Discipline)
+* Theo Vogels, dựa vào giá trị trung bình rất dễ khiến kỹ sư tự đánh lừa bản thân, vì con số trung bình che giấu trải nghiệm tồi tệ của người dùng ở phần đuôi (extreme ends).
+* Kỹ sư cần giữ tư duy **"mọi thứ đều có thể hỏng bất cứ lúc nào" (everything fails all the time)**. Amazon rèn luyện điều này bằng các buổi diễn tập chủ động: cố tình ngắt một phần hạ tầng đang chạy thật để kiểm tra khả năng chịu lỗi của hệ thống.
 
-### Tách biệt bộ nhớ khi vận hành Agent thực tế
-* Khi triển khai với **Amazon Bedrock AgentCore**, việc phân tách rõ ràng giữa **bộ nhớ ngắn hạn** (trạng thái phiên làm việc hiện tại) và **bộ nhớ dài hạn** (ngữ cảnh người dùng xuyên suốt) là yếu tố then chốt giúp Agent giữ thông tin chính xác mà không làm phình ngữ cảnh.
+### Hình mẫu "Renaissance Developer"
+* Lập trình viên sẽ không trở nên lỗi thời nếu phát triển dựa trên 5 phẩm chất:
+  * **Sự tò mò (Curiosity)** để luôn tìm hiểu bản chất hoạt động bên dưới.
+  * **Tư duy hệ thống (Systems thinking)** để nhìn thấy bức tranh tổng thể thay vì chỉ các tính năng rời rạc.
+  * **Tinh thần làm chủ (Ownership)** đối với độ tin cậy, bảo mật và chất lượng sản phẩm mình làm ra.
+  * **Kiến thức rộng kết hợp chuyên môn sâu** trên toàn bộ vòng đời phát triển phần mềm.
+  * **Kỹ năng giao tiếp (Communication skills)** để làm rõ bài toán đằng sau các yêu cầu mơ hồ và giải thích các đánh đổi kỹ thuật.
+* Ông ví AI như một **"trình biên dịch ngôn ngữ tự nhiên" (natural-language compiler)** — cực kỳ nhanh nhưng vẫn dễ sinh ra sai sót, nên kết quả đầu ra luôn cần con người kiểm chứng.
 
-### Kiểm soát chi phí, Context và Guardrails cho AI Agent
-* Qua phiên **Kiro Crew** và phần Q&A bế mạc, các diễn giả nhấn mạnh kỷ luật vận hành gồm:
-  * **Quản trị Context & Token:** Xử lý khi đầy context window, đo lường mức tiêu thụ token theo từng thành phần và dọn bỏ bộ nhớ lỗi thời để tránh chi phí tăng vọt.
-  * **Thiết lập Guardrails chặt chẽ:** Đảm bảo AI Agent không bao giờ vô tình xóa nhầm hạ tầng hay làm rò rỉ dữ liệu nhạy cảm.
+### Cảnh giác với câu nói "We've Always Done It This Way"
+* Khép lại bài nói chuyện, Dr. Werner Vogels trích lại lời cảnh báo nổi tiếng của Grace Hopper về cụm từ nguy hiểm nhất trong ngành phần mềm — nhắc nhở mỗi kỹ sư phải định kỳ rà soát và làm mới cách học, cách thiết kế cũng như cách viết code của chính mình.
 
-## Thói quen thay đổi và áp dụng vào công việc
+## Bài học áp dụng vào công việc
 
-Sau buổi sáng hôm đó, tôi rút ra 5 thói quen kỹ thuật cần thay đổi ngay trong quá trình làm dự án:
-1. **Agent càng tự chủ, Guardrails càng phải mạnh:** Luôn tự hỏi *"Nếu nó chạy sai thì sao?"* trước khi hỏi *"Nó làm được gì?"*. Với dự án coding-assistant nhỏ của mình, tôi sẽ rà soát toàn bộ access keys, đảm bảo không có secrets nằm trong repository và giới hạn quyền của các công cụ ở mức tối thiểu (least privilege).
-2. **Xem Context và Bộ nhớ là tài nguyên đắt đỏ:** Thay vì dán toàn bộ dữ liệu lớn vào prompt, tôi sẽ chia nhỏ tác vụ, mở phiên làm việc mới cho từng việc cụ thể và chỉ đưa vào đúng thông tin thực sự cần thiết để vừa tiết kiệm chi phí vừa giúp mô hình không bị nhiễu.
-3. **Đưa kiểm tra bảo mật lên đầu quy trình:** Thay đổi thói quen "làm cho chạy trước rồi tính bảo mật sau"; rà soát cấu hình hạ tầng và danh sách phân quyền trước mọi lần triển khai, kể cả các bản dựng thử nghiệm.
-4. **Học từ những người trực tiếp vận hành Production:** Thu hẹp khoảng cách giữa bài tập trên lớp và hệ thống thực tế bằng cách tự xây dựng một agent gọn nhẹ có logging đầy đủ và ghi chép lại bài học rút ra.
-5. **Chủ động kết nối cộng đồng:** Vượt qua sự ngại ngùng khi giao tiếp với người lạ bằng mục tiêu đặt ít nhất một câu hỏi trong phần Q&A và làm quen với hai người bạn mới ở những sự kiện tiếp theo.
+Sau buổi chia sẻ, tôi đặt ra 5 nguyên tắc hành động cụ thể cho quá trình học và làm dự án:
+1. **AI viết code, nhưng tôi là người chịu trách nhiệm:** Không bao giờ commit một dòng code do AI tạo ra mà bản thân không giải thích được. Trước khi chấp nhận code, phải tự kiểm tra các edge case, lỗ hổng bảo mật và điểm nghẽn hiệu năng.
+2. **Nhìn toàn bộ hệ thống thay vì các tính năng đơn lẻ:** Tự vẽ lại toàn bộ luồng dữ liệu của dự án cá nhân từ giao diện (UI) xuống cơ sở dữ liệu và tự đặt câu hỏi: *điều gì sẽ xảy ra nếu thành phần này bị sập?* Phần lớn sự cố nghiêm trọng đều bắt nguồn từ những giả định không được kiểm chứng.
+3. **Hiểu rõ Workload thực tế trước khi chọn Tech Stack:** Không chọn công cụ hay framework chỉ vì xu hướng. Trước khi quyết định, phải liệt kê rõ các loại truy vấn và nhu cầu xử lý dữ liệu thực sự của ứng dụng.
+4. **Coi trọng kỹ năng giao tiếp:** Xem giao tiếp là năng lực cốt lõi để nắm bắt đúng vấn đề, giải thích các đánh đổi kỹ thuật cho người không chuyên, luyện viết tài liệu súc tích và chủ động thuyết trình nhiều hơn trong các dự án nhóm.
+5. **Định kỳ rà soát lại kiến trúc và mã nguồn AI hỗ trợ:** Tránh đi theo lối mòn cũ bằng cách chủ động vẽ lại sơ đồ kiến trúc và kiểm tra lại toàn bộ đoạn code từng nhờ AI viết.
 
 ## Trải nghiệm cá nhân
 
-* **Nhận thức và Tư duy kỹ thuật:**
-  * Điều đọng lại lớn nhất sau khi rời Bitexco không phải là một công cụ cụ thể, mà là tư duy kỹ thuật: làm cho AI chạy được mới chỉ là bước một; giữ cho nó an toàn, tối ưu chi phí và nằm trong tầm kiểm soát mới là công việc thực sự của kỹ sư.
+* **Sự thay đổi trong nhận thức:**
+  * Bước ra khỏi hội trường, tôi cảm thấy nhẹ nhõm thay vì lo âu. Điều đọng lại không phải là lời động viên chung chung kiểu *"đừng lo về AI"*, mà là góc nhìn rõ ràng về những giá trị AI chưa thể thay thế: khả năng phán đoán chuẩn xác, tư duy hệ thống, tinh thần trách nhiệm và niềm tự hào nghề nghiệp.
 * **Hành động cụ thể ngay trong tuần:**
-  * Tôi bắt đầu ngay với hai việc: kiểm tra lại toàn bộ phân quyền và secrets trong dự án hiện tại, đồng thời thực hành quản lý context tinh gọn hơn mỗi khi làm việc với AI.
+  * Bước đầu tiên tôi thực hiện ngay trong tuần này là vẽ lại sơ đồ kiến trúc cho dự án hiện tại và rà soát kỹ từng phần mã nguồn mà trước đây tôi đã để AI viết giúp.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![First Cloud AI Journey Meetup](/images/4-Event/event3.jpg)
+![Navigating the Future of Cloud & AI in Vietnam](/images/4-Event/event3.jpg)
 
-> Tổng thể, ba giờ đồng hồ sáng thứ Bảy tại tầng 26 Bitexco mang lại giá trị vượt xa mong đợi, giúp tôi củng cố tư duy về bảo mật sớm, tối ưu chi phí ngữ cảnh và kỹ năng xây dựng AI Agent thực tế trên AWS.
+> Tổng thể, buổi chia sẻ của Dr. Werner Vogels đã giúp tôi nhìn nhận lại vai trò của kỹ sư trong kỷ nguyên AI: tốc độ sinh code chỉ là công cụ hỗ trợ, còn giá trị thật nằm ở việc thấu hiểu workload, thiết kế hệ thống bền vững và chịu trách nhiệm đến cùng cho từng dòng code đưa lên vận hành.
